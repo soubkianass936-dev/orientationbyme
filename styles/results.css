@@ -1,0 +1,508 @@
+/* Results Page Styles - Cohérent avec le design existant */
+/* Utilise les mêmes variables CSS et styles que le reste du site */
+
+/* Section des résultats - utilise la même structure que test-section */
+.results-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* En-tête des résultats */
+.results-title-section {
+    text-align: center;
+    margin-bottom: var(--space-xl);
+}
+
+.results-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: var(--space-md);
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.results-subtitle {
+    font-size: 1.125rem;
+    color: var(--text-light);
+    font-weight: 400;
+}
+
+/* Affichage principal du résultat */
+.result-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: var(--space-2xl);
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border-light);
+    margin-bottom: var(--space-xl);
+    position: relative;
+    overflow: hidden;
+}
+
+.result-display::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary) 0%, var(--primary-light) 100%);
+}
+
+/* Cercle du résultat - design cohérent avec les autres éléments */
+.result-circle {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--space-xl);
+    box-shadow: 
+        0 10px 30px rgba(46, 204, 113, 0.3),
+        0 5px 15px rgba(46, 204, 113, 0.2);
+    position: relative;
+    transform: scale(0);
+    opacity: 0;
+    transition: all 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.result-circle::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary-light) 0%, var(--primary) 100%);
+    z-index: -1;
+    opacity: 0.2;
+    filter: blur(6px);
+}
+
+.result-number {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--white);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transform: scale(0);
+    opacity: 0;
+    transition: all 0.6s ease-out;
+}
+
+/* Informations du résultat */
+.result-info {
+    max-width: 500px;
+}
+
+.result-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: var(--space-md);
+}
+
+.result-description {
+    font-size: 1rem;
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+/* Section d'analyse - utilise le même style que les cartes existantes */
+.analysis-section {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    padding: var(--space-xl);
+    border: 1px solid var(--border-light);
+    margin-bottom: var(--space-xl);
+}
+
+.analysis-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: var(--space-lg);
+    text-align: center;
+}
+
+/* Résumé de l'analyse - style cohérent avec les stats du hero */
+.breakdown-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--space-lg);
+    margin-bottom: var(--space-xl);
+    padding: var(--space-lg);
+    background: var(--background-alt);
+    border-radius: var(--radius-lg);
+}
+
+.summary-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: var(--space-md);
+    background: var(--white);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-light);
+}
+
+.summary-label {
+    font-size: 0.875rem;
+    color: var(--text-light);
+    margin-bottom: var(--space-xs);
+    font-weight: 500;
+}
+
+.summary-value {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--primary);
+}
+
+/* Détail par type - style cohérent avec les options du test */
+.breakdown-details h4 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: var(--space-lg);
+    text-align: center;
+}
+
+.type-breakdown {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.type-item {
+    padding: var(--space-md);
+    background: var(--background-alt);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-light);
+    transition: all var(--transition-normal);
+}
+
+.type-item.dominant {
+    background: rgba(46, 204, 113, 0.1);
+    border-color: var(--primary);
+    box-shadow: 0 4px 12px rgba(46, 204, 113, 0.2);
+}
+
+.type-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    margin-bottom: var(--space-sm);
+}
+
+.type-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--white);
+    color: var(--text-light);
+    font-weight: 600;
+    font-size: 0.875rem;
+    box-shadow: var(--shadow-sm);
+    flex-shrink: 0;
+}
+
+.type-item.dominant .type-number {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.type-name {
+    flex: 1;
+    font-weight: 500;
+    color: var(--text);
+    font-size: 0.875rem;
+}
+
+.type-count {
+    font-weight: 600;
+    color: var(--primary);
+    font-size: 0.875rem;
+    min-width: 30px;
+    text-align: right;
+}
+
+.type-bar {
+    width: 100%;
+    height: 6px;
+    background: var(--white);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    margin-bottom: var(--space-xs);
+}
+
+.type-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary) 0%, var(--primary-light) 100%);
+    border-radius: var(--radius-sm);
+    transition: width 1s ease-out;
+    width: 0%;
+}
+
+.type-percentage {
+    font-size: 0.75rem;
+    color: var(--text-light);
+    text-align: right;
+    font-weight: 500;
+}
+
+/* État "aucun résultat" - style cohérent avec les autres états */
+.no-results-content {
+    text-align: center;
+    padding: var(--space-3xl) var(--space-xl);
+}
+
+.no-results-icon {
+    font-size: 4rem;
+    margin-bottom: var(--space-lg);
+    opacity: 0.7;
+}
+
+.no-results-title {
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: var(--space-lg);
+}
+
+.no-results-description {
+    font-size: 1.125rem;
+    color: var(--text-light);
+    line-height: 1.6;
+    margin-bottom: var(--space-xl);
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Animations - cohérentes avec les animations existantes */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.result-display {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+/* Animation du cercle au chargement */
+.result-circle.animate {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/* Animation du nombre */
+.result-number.animate {
+    animation: bounce 1s ease-out;
+}
+
+@keyframes bounce {
+    0%, 20%, 53%, 80%, 100% {
+        transform: translate3d(0, 0, 0);
+    }
+    40%, 43% {
+        transform: translate3d(0, -8px, 0);
+    }
+    70% {
+        transform: translate3d(0, -4px, 0);
+    }
+    90% {
+        transform: translate3d(0, -2px, 0);
+    }
+}
+
+/* Responsive Design - cohérent avec le reste du site */
+@media (max-width: 768px) {
+    .results-title {
+        font-size: 2rem;
+    }
+    
+    .result-circle {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .result-number {
+        font-size: 2.5rem;
+    }
+    
+    .result-display {
+        padding: var(--space-xl);
+    }
+    
+    .analysis-section {
+        padding: var(--space-lg);
+    }
+    
+    .breakdown-summary {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+    
+    .type-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-sm);
+    }
+    
+    .type-name {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .results-title {
+        font-size: 1.75rem;
+    }
+    
+    .result-circle {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .result-number {
+        font-size: 2.5rem;
+    }
+    
+    .result-display {
+        padding: var(--space-lg);
+        margin: var(--space-md);
+    }
+    
+    /* Optimisation des boutons sur mobile */
+    .results-actions {
+        flex-direction: column;
+        gap: var(--space-md);
+        padding: var(--space-md);
+    }
+    
+    .results-actions .btn {
+        width: 100%;
+        max-width: 100%;
+        padding: var(--space-md) var(--space-lg);
+        font-size: 0.9rem;
+        min-height: 48px;
+        border-radius: var(--radius-lg);
+    }
+    
+    .results-actions .btn svg {
+        width: 18px;
+        height: 18px;
+    }
+    
+    .analysis-section {
+        padding: var(--space-md);
+    }
+    
+    .breakdown-summary {
+        padding: var(--space-md);
+    }
+    
+    .summary-item {
+        padding: var(--space-sm);
+    }
+    
+    .type-item {
+        padding: var(--space-sm);
+    }
+    
+    .type-header {
+        gap: var(--space-xs);
+    }
+    
+    .type-number {
+        width: 28px;
+        height: 28px;
+        font-size: 0.8rem;
+    }
+    
+    .type-name {
+        font-size: 0.75rem;
+    }
+    
+    .type-count {
+        font-size: 0.8rem;
+    }
+}
+
+/* États de focus et d'interaction - cohérents avec le reste */
+.result-circle:focus {
+    outline: 3px solid var(--primary-light);
+    outline-offset: 4px;
+}
+
+.type-item:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.type-item.dominant:hover {
+    box-shadow: 0 6px 16px rgba(46, 204, 113, 0.3);
+}
+
+/* Accessibilité - cohérent avec le reste du site */
+@media (prefers-reduced-motion: reduce) {
+    .result-circle,
+    .result-number,
+    .type-fill {
+        transition: none;
+        animation: none;
+    }
+    
+    .result-circle {
+        transform: scale(1);
+        opacity: 1;
+    }
+    
+    .result-number {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Styles d'impression - cohérents avec le reste */
+@media print {
+    .result-circle {
+        box-shadow: none;
+        border: 2px solid var(--primary);
+    }
+    
+    .analysis-section {
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+}

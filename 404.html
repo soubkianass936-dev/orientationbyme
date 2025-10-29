@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page non trouvée - 404 | OrientationPro</title>
+    <meta name="description" content="La page que vous recherchez n'existe pas. Retournez à notre test de personnalité professionnelle gratuit.">
+    <meta name="robots" content="noindex, follow">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="brand-icon">🧠</span>
+                <span class="brand-text">OrientationPro</span>
+            </div>
+            <a href="index.html" class="nav-link">Retour à l'accueil</a>
+        </div>
+    </nav>
+
+    <!-- 404 Section -->
+    <main class="hero">
+        <div class="hero-content">
+            <div class="error-content">
+                <div class="error-icon">🔍</div>
+                <h1 class="error-title">Page non trouvée</h1>
+                <p class="error-description">
+                    Désolé, la page que vous recherchez n'existe pas ou a été déplacée.
+                    Mais ne vous inquiétez pas, vous pouvez toujours découvrir votre profil professionnel idéal !
+                </p>
+                
+                <div class="error-actions">
+                    <a href="index.html" class="btn btn-primary btn-large">
+                        <span>Retour à l'accueil</span>
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                            <polyline points="9,22 9,12 15,12 15,22"/>
+                        </svg>
+                    </a>
+                    <a href="test.html" class="btn btn-secondary btn-large">
+                        <span>Passer le test</span>
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+                
+                <div class="error-suggestions">
+                    <h3>Pages populaires :</h3>
+                    <ul>
+                        <li><a href="index.html">Test de personnalité professionnelle</a></li>
+                        <li><a href="test.html">Passer le test gratuit</a></li>
+                        <li><a href="guide-orientation-professionnelle.html">Guide d'orientation</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="brand">
+                        <span class="brand-icon">🧠</span>
+                        <span class="brand-text">OrientationPro</span>
+                    </div>
+                    <p class="footer-description">
+                        Test de personnalité professionnelle pour découvrir votre carrière idéale.
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 OrientationPro. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="scripts/main.js"></script>
+    
+    <style>
+        .error-content {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .error-icon {
+            font-size: 4rem;
+            margin-bottom: var(--space-lg);
+            opacity: 0.7;
+        }
+        
+        .error-title {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: var(--space-lg);
+        }
+        
+        .error-description {
+            font-size: 1.125rem;
+            color: var(--text-light);
+            line-height: 1.6;
+            margin-bottom: var(--space-2xl);
+        }
+        
+        .error-actions {
+            display: flex;
+            gap: var(--space-lg);
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: var(--space-2xl);
+        }
+        
+        .error-suggestions {
+            text-align: left;
+            background: var(--white);
+            padding: var(--space-xl);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-light);
+        }
+        
+        .error-suggestions h3 {
+            margin-bottom: var(--space-md);
+            color: var(--text);
+        }
+        
+        .error-suggestions ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .error-suggestions li {
+            margin-bottom: var(--space-sm);
+        }
+        
+        .error-suggestions a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .error-suggestions a:hover {
+            color: var(--primary-dark);
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .error-title {
+                font-size: 2rem;
+            }
+            
+            .error-actions {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</body>
+</html>
+
+

@@ -1,0 +1,32 @@
+# Robots.txt pour OrientationPro
+# Test de personnalité professionnelle
+
+User-agent: *
+Allow: /
+
+# Pages importantes à indexer
+Allow: /index.html
+Allow: /test.html
+Allow: /results.html
+Allow: /guide-orientation-professionnelle.html
+Allow: /metiers-ideaux-personnalite.html
+Allow: /reconversion-professionnelle.html
+Allow: /faq-test-personnalite.html
+
+# Ressources statiques
+Allow: /styles/
+Allow: /scripts/
+Allow: /assets/
+
+# Fichiers à ne pas indexer
+Disallow: /test-results.html
+Disallow: /test-new-results.html
+Disallow: /*.json
+Disallow: /admin/
+Disallow: /private/
+
+# Sitemap
+Sitemap: https://orientationbyme.com/sitemap.xml
+
+# Délai entre les requêtes (en secondes)
+Crawl-delay: 1
